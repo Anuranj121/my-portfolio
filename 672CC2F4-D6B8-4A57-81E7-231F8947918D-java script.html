@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>hello welcome to my website</h1>
+
+    <script>
+        var a=false
+        console.log(typeof a)
+        const object={
+            firstname: "anuranj",
+            secondname: "aadhith"
+        }
+        console.log(object.firstname)
+        const array =[1,2,4,5,7,object,"hdhfghd",[1,34,5]]
+        console.log(array)
+        //if statement 
+        var vasu="anuranj"
+        if(vasu==="aadhi") {
+            console.log("you have correct answer")
+        }else {
+            console.log("please try again")
+        }
+        //switch condition
+        const x=25
+        switch(x) {
+            case 20:
+                console.log("its 20");
+                break;
+            case 30:
+                console.log("its 30");
+                break;
+            case 50:
+                console.log("its 60");
+                break;
+            case 70:
+                console.log("its 70");
+                break;
+            default:
+                console.log("you got right");
+                break;
+        }
+        // just a problem ofr if else
+        const e=10
+        const b=30
+        if(e==10 && b==20) {
+            console.log("its not true")
+        }else if(e==10 && b==30) {
+            console.log("you got the right answer")
+
+        }else {
+            console.log("try again")
+        }
+        // this is the logo for or ||
+
+        // for loop condition
+         const sui=[1,2,"kannur",5,6,"aadhi"]
+         for(let i = 0; i < sui.length; i ++) {
+            console.log(sui[i])
+         }
+         newarray=[]
+         const add=[1,2,4,5,6,7]
+         for(let i=0; i < add.length; i ++) {
+            console.log(add[i]*2)
+            newarray.push(add[i]*3)
+            
+         }
+         console.log(newarray)
+         // factorial using for loop
+         let fact=1
+         const tt=5
+         for(let i=1; i<=tt; i ++) {
+            fact=fact*i
+         }
+         console.log(fact)
+         
+
+         // another problem using js
+         let even,odd
+         let canappi=[1,2,4,5,6,4]
+         for(let i in canappi) {
+            if(i%2==0){
+                even=i*2
+            }else {
+                odd=i/2
+            }
+            console.log(even)
+            console.log(odd)32
+         }
+
+
+    </script>
+</body>
+</html>
